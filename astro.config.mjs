@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   output: 'static',
-  base: '/poc-fill-in-quizzes-astro',
+  base: '/poc-staging-astro',
   vite: {
     plugins: [tailwindcss()],
   },
